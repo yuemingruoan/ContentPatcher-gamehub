@@ -1,0 +1,41 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <LangVersion>12.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>ContentPatcher.ghmod</AssemblyName>
+    <RootNamespace>GameHub.Stardew.ContentPatcher</RootNamespace>
+    <Version>1.0.0</Version>
+    <AssemblyTitle>Content Patcher (GameHub)</AssemblyTitle>
+    <NoWarn>$(NoWarn);NETSDK1138</NoWarn>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <StardewRefsDir>C:\Users\shiyu\.gemini\antigravity\brain\45306932-27b3-4ae6-8787-841e5f6e2dd4\scratch\stardew_refs</StardewRefsDir>
+    <GameHubRuntimeDll>C:\Users\shiyu\Documents\Project\shiyu\mod-sdk\Mod-SDK\runtime\dotnet\GameHub.ModRuntime\bin\Release\net6.0\GameHub.ModRuntime.dll</GameHubRuntimeDll>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="GameHub.ModRuntime">
+      <HintPath>$(GameHubRuntimeDll)</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Stardew Valley">
+      <HintPath>$(StardewRefsDir)\Stardew Valley.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="StardewValley.GameData">
+      <HintPath>$(StardewRefsDir)\StardewValley.GameData.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="MonoGame.Framework">
+      <HintPath>$(StardewRefsDir)\MonoGame.Framework.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="xTile">
+      <HintPath>$(StardewRefsDir)\xTile.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

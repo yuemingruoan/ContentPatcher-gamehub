@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "package_id": "com.gamehub.stardew.content_patcher",
+  "kind": "mod",
+  "version": "1.0.0",
+  "name": "Content Patcher (GameHub)",
+  "description": "Data-driven Stardew Valley asset patching framework supporting dynamic tokens, Load, EditData, and EditImage patches on GameHub.ModRuntime.",
+  "authors": ["GameHub", "Pathoschild (original concept)"],
+  "game": {
+    "id": "steam:413150"
+  },
+  "environment": {
+    "game_os": ["windows"],
+    "arches": ["x64"]
+  },
+  "requires_interfaces": {
+    "gamehub.plugin": "^1.0.0"
+  },
+  "uses": {
+    "gamehub.plugin": [
+      {
+        "entry": "plugin/ContentPatcher.ghmod.dll",
+        "dir": "plugin",
+        "kind": "managed",
+        "config_file": "config.json"
+      }
+    ]
+  }
+}

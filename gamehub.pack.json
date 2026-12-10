@@ -1,0 +1,9 @@
+{
+  "manifest": "mod.json",
+  "out": "dist/com.gamehub.stardew.content_patcher-1.0.0.zip",
+  "files": [
+    { "from": "LICENSE", "to": "LICENSE" },
+    { "from": "README.md", "to": "README.md" },
+    { "from": "plugin", "to": "plugin" }
+  ]
+}
