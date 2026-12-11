@@ -5,7 +5,7 @@
   "version": "1.0.0",
   "name": "Content Patcher (GameHub)",
   "description": "Data-driven Stardew Valley asset patching framework supporting dynamic tokens, Load, EditData, and EditImage patches on GameHub.ModRuntime.",
-  "authors": ["GameHub", "Pathoschild (original concept)"],
+  "authors": ["时雨"],
   "game": {
     "id": "steam:413150"
   },
