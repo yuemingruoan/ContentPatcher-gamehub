@@ -1,0 +1,9 @@
+{
+  "gmcm.section": "内容补丁框架 (Content Patcher) 设置",
+  "gmcm.enabled.name": "启用资源补丁",
+  "gmcm.enabled.tooltip": "Content Patcher 内容包总开关。",
+  "gmcm.invalidate_on_warp.name": "切换场景时刷新资源缓存",
+  "gmcm.invalidate_on_warp.tooltip": "切换地图或场景时重新刷新与位置相关的补丁资源。",
+  "gmcm.verbose_logging.name": "详细补丁日志",
+  "gmcm.verbose_logging.tooltip": "将逐条补丁分发记录写入 gamehub_stardew_loader.log。"
+}

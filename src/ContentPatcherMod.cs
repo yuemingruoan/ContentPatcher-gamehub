@@ -29,6 +29,7 @@ public sealed class ContentPatcherMod : IGameHubMod
     public void Initialize(IGameHubHost host)
     {
         _host = host;
+        ModI18n.Initialize(host.ModDirectory);
         _config = host.Config.Read<ContentPatcherConfig>();
         _tokens = new TokenEngine(host);
         _applier = new PatchApplier(host, _tokens);
@@ -343,25 +344,25 @@ public sealed class ContentPatcherMod : IGameHubMod
                 InvalidateAllPatchedAssets();
             });
 
-        gmcm.AddSectionTitle(_host.ModId, () => "Content Patcher Settings");
+        gmcm.AddSectionTitle(_host.ModId, () => ModI18n.Get("gmcm.section", "Content Patcher Settings"));
         gmcm.AddBoolOption(
             _host.ModId,
             getValue: () => _config.Enabled,
             setValue: v => _config.Enabled = v,
-            name: () => "Enable Asset Patches",
-            tooltip: () => "Master toggle for Content Patcher content packs.");
+            name: () => ModI18n.Get("gmcm.enabled.name", "Enable Asset Patches"),
+            tooltip: () => ModI18n.Get("gmcm.enabled.tooltip", "Master toggle for Content Patcher content packs."));
         gmcm.AddBoolOption(
             _host.ModId,
             getValue: () => _config.AutoInvalidateOnWarp,
             setValue: v => _config.AutoInvalidateOnWarp = v,
-            name: () => "Invalidate On Location Warp",
-            tooltip: () => "Refresh location-dependent patched assets when warping.");
+            name: () => ModI18n.Get("gmcm.invalidate_on_warp.name", "Invalidate On Location Warp"),
+            tooltip: () => ModI18n.Get("gmcm.invalidate_on_warp.tooltip", "Refresh location-dependent patched assets when warping."));
         gmcm.AddBoolOption(
             _host.ModId,
             getValue: () => _config.VerboseLogging,
             setValue: v => _config.VerboseLogging = v,
-            name: () => "Verbose Patch Logging",
-            tooltip: () => "Log individual patch dispatches to gamehub_stardew_loader.log.");
+            name: () => ModI18n.Get("gmcm.verbose_logging.name", "Verbose Patch Logging"),
+            tooltip: () => ModI18n.Get("gmcm.verbose_logging.tooltip", "Log individual patch dispatches to gamehub_stardew_loader.log."));
     }
 
     private sealed class ContentPatcherApiImpl : IContentPatcherApi
