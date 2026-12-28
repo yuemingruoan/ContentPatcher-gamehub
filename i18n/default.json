@@ -1,0 +1,9 @@
+{
+  "gmcm.section": "Content Patcher Settings",
+  "gmcm.enabled.name": "Enable Asset Patches",
+  "gmcm.enabled.tooltip": "Master toggle for Content Patcher content packs.",
+  "gmcm.invalidate_on_warp.name": "Invalidate On Location Warp",
+  "gmcm.invalidate_on_warp.tooltip": "Refresh location-dependent patched assets when warping.",
+  "gmcm.verbose_logging.name": "Verbose Patch Logging",
+  "gmcm.verbose_logging.tooltip": "Log individual patch dispatches to gamehub_stardew_loader.log."
+}

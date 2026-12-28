@@ -6,7 +6,7 @@
     <ImplicitUsings>disable</ImplicitUsings>
     <AssemblyName>ContentPatcher.ghmod</AssemblyName>
     <RootNamespace>GameHub.Stardew.ContentPatcher</RootNamespace>
-    <Version>1.0.0</Version>
+    <Version>1.0.1</Version>
     <AssemblyTitle>Content Patcher (GameHub)</AssemblyTitle>
     <NoWarn>$(NoWarn);NETSDK1138</NoWarn>
   </PropertyGroup>
@@ -37,5 +37,8 @@
       <HintPath>$(StardewRefsDir)\xTile.dll</HintPath>
       <Private>false</Private>
     </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="..\i18n\*.json" LogicalName="i18n/%(Filename)%(Extension)" />
   </ItemGroup>
 </Project>
